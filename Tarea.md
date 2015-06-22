@@ -1,5 +1,7 @@
 Hacer una excepción donde se la validación de una palabra tiene que estar en un rango mínimo de 4 caracteres y máximo 10 caracteres y si no salga la excepción de el rango.
 
+
+
 ###########################################################################
 package tareaexcepcion;
 
@@ -8,6 +10,8 @@ public class ErrorRangoException extends Exception {
     super("LA PALABRA INGRESADA DEBE ESTAR ENTRE 4 Y 10 CARACTERES!!!");    
     }
 }
+
+
 
 ##########################################################################
 
@@ -30,6 +34,8 @@ public class ProbarRango {
     }
   }   
 }
+
+
 
 ########################################################################
 
